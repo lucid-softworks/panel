@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/panel",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Compose accessible, unstyled application panels from directly styleable React components.",
   "keywords": [
     "accessibility",
