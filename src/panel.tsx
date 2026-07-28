@@ -282,21 +282,3 @@ export const PanelButtons: ForwardRefExoticComponent<
     </footer>
   );
 });
-
-export interface PanelComponents {
-  readonly Actions: typeof PanelActions;
-  readonly Buttons: typeof PanelButtons;
-  readonly Content: typeof PanelContent;
-  readonly Header: typeof PanelHeader;
-  readonly Root: typeof PanelRoot;
-  readonly Title: typeof PanelTitle;
-}
-
-export const Panel: PanelComponents = {
-  Actions: PanelActions,
-  Buttons: PanelButtons,
-  Content: PanelContent,
-  Header: PanelHeader,
-  Root: PanelRoot,
-  Title: PanelTitle,
-};
