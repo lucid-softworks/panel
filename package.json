@@ -44,7 +44,7 @@
     "bench": "vitest bench --run",
     "bench:smoke": "VITEST_BENCHMARK_SMOKE=1 vitest bench --run",
     "build": "vite build && tsc -p tsconfig.build.json",
-    "check": "oxfmt --check . && oxlint . && tsc -p tsconfig.json && pnpm demo:build && vitest run --coverage && pnpm run doctor && publint && VITEST_BENCHMARK_SMOKE=1 vitest bench --run",
+    "check": "oxfmt --check . && oxlint . && pnpm demo:build && tsc -p tsconfig.json && vitest run --coverage && pnpm run doctor && publint && VITEST_BENCHMARK_SMOKE=1 vitest bench --run",
     "demo:build": "pnpm build && vite build demo --config demo/vite.config.ts",
     "demo:dev": "vite demo --config demo/vite.config.ts",
     "doctor": "react-doctor . --warnings --blocking warning --no-telemetry",
